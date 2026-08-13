@@ -1,0 +1,33 @@
+CANDIDATE MASTER RESUME & GITHUB PROJECTS DIRECTORY
+
+Candidate Name: Alex Mercer
+Target Roles: Senior Python Backend Engineer, AI Systems Architect, Lead Cloud Engineer
+Contact: alex.mercer@cloudtech.example.com | San Francisco, CA
+
+SUMMARY OF QUALIFICATIONS:
+Over 6 years of experience building high-scale Python microservices, distributed cloud architectures, and agentic AI systems on Google Cloud Platform (GCP). Expert in Google ADK, Vertex AI, BigQuery, FastAPI, Docker, and Kubernetes.
+
+GITHUB REPOSITORIES & PROJECTS:
+
+1. Project Name: Microservice API Engine
+   Repository: https://github.com/alex-mercer/microservice-api-engine
+   Technologies: Python, FastAPI, Docker, PostgreSQL, Redis, OpenTelemetry
+   Key Highlights:
+   - Designed and deployed high-throughput async REST APIs handling 15,000 requests/sec.
+   - Built custom JWT authentication, rate limiting middleware, and OpenTelemetry instrumentation for Distributed Tracing in GCP Cloud Trace.
+   - Reduced p99 latency by 45% through Redis caching and PostgreSQL query optimization.
+
+2. Project Name: BigQuery Agentic Data Pipeline
+   Repository: https://github.com/alex-mercer/bq-agentic-pipeline
+   Technologies: Python, Google ADK, Vertex AI, BigQuery, Dataform, Cloud Composer
+   Key Highlights:
+   - Built automated ELT data ingestion pipelines ingesting 500GB+ daily into BigQuery.
+   - Integrated Vertex AI Gemini 3.6 Flash and Google ADK function tools for natural language data analytics and automated SQL synthesis.
+   - Designed Dataform assertions and automated data quality checks, achieving 99.9% pipeline reliability.
+
+3. Project Name: Vertex AI RAG Search Engine
+   Repository: https://github.com/alex-mercer/vertex-rag-search
+   Technologies: Python, Vertex AI RAG Engine, Vector Search, FastAPI, GCS
+   Key Highlights:
+   - Built a serverless retrieval-augmented generation (RAG) engine over technical documentation corpora in Vertex AI Vector Search.
+   - Implemented custom LLM parsing prompts and semantic chunking to deliver sub-200ms vector search retrieval.
